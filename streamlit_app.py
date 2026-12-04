@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 # Load trained model
-model = joblib.load("models/customer_churn_model.pkl")
+model = joblib.load("customer_churn_model.pkl")
 
 # Page configuration
 st.set_page_config(
