@@ -48,11 +48,27 @@ monthly_charges = st.number_input(
 # Prediction button
 if st.button("Predict Customer Churn"):
 
-    customer = pd.DataFrame({
-        "tenure": [tenure],
-        "Contract": [contract],
-        "MonthlyCharges": [monthly_charges]
-    })
+    customer = pd.DataFrame([{
+    "gender": gender,
+    "SeniorCitizen": senior_citizen,
+    "Partner": partner,
+    "Dependents": dependents,
+    "tenure": tenure,
+    "PhoneService": phone_service,
+    "MultipleLines": multiple_lines,
+    "InternetService": internet_service,
+    "OnlineSecurity": online_security,
+    "OnlineBackup": online_backup,
+    "DeviceProtection": device_protection,
+    "TechSupport": tech_support,
+    "StreamingTV": streaming_tv,
+    "StreamingMovies": streaming_movies,
+    "Contract": contract,
+    "PaperlessBilling": paperless_billing,
+    "PaymentMethod": payment_method,
+    "MonthlyCharges": monthly_charges,
+    "TotalCharges": total_charges
+}])
 
     prediction = model.predict(customer)[0]
 
